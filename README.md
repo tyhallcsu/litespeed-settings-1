@@ -1,13 +1,23 @@
+![Lightspeed archive — Vend POS   /   Source comparison](guide.svg)
+
 # litespeed-settings
 
-**Historical sibling of the canonical [tyhallcsu/litespeed-settings](https://github.com/tyhallcsu/litespeed-settings) repository.**
-The owner selected that repository as canonical on October 18, 2026. Use its
-[setup and behavior guide](https://github.com/tyhallcsu/litespeed-settings/blob/main/README.md)
-for new work. This copy remains available for source comparison; no script has
-been deleted, replaced or installed by this documentation change.
+This public archive preserves six Lightspeed / Vend POS scripts for comparison. The [canonical project](https://github.com/tyhallcsu/litespeed-settings) is private. The owner selected it on October 18, 2026. Maintainers with access can use its [setup guide](https://github.com/tyhallcsu/litespeed-settings/blob/main/README.md) for new work.
 
 These are **Lightspeed / Vend POS browser userscripts**, not LiteSpeed web-server
 settings. The original repository title above is retained.
+
+## Compare two versions offline
+
+[Settings](litespeed-settings.user.js) · [Toolbox](litespeed-toolbox.user.js) · [Syntax checks](#local-validation)
+
+From a local checkout, inspect the differences without loading a script into a register.
+
+```sh
+git diff --no-index -- litespeed-toolbox.js litespeed-toolbox.user.js
+```
+
+Exit status 1 means the files differ. Check the userscript header, match patterns and storage keys before comparing the event handlers. The table below records a historical comparison.
 
 ## What is preserved here
 
